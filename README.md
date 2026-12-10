@@ -14,56 +14,56 @@ top campaigns, captured malware, ATT&CK techniques)
 ## Live stats
 
 <!-- STATS:START -->
-_Last updated 2026-12-08 · 33 days of collection · updated automatically every day._
+_Last updated 2026-12-09 · 34 days of collection · updated automatically every day._
 
 | Metric | Value |
 |---|---|
-| Attacker sessions | 230,225 |
-| Unique attacker IPs | 3,649 |
-| Countries | 126 |
-| Successful logins | 229,154 |
-| Hands-on sessions | 214,638 |
-| Distinct attack campaigns | 2,378 (largest: 332 source IPs) |
+| Attacker sessions | 246,534 |
+| Unique attacker IPs | 3,719 |
+| Countries | 127 |
+| Successful logins | 245,455 |
+| Hands-on sessions | 228,280 |
+| Distinct attack campaigns | 2,506 (largest: 335 source IPs) |
 | Malware samples captured | 89 |
 | MITRE ATT&CK techniques observed | 9 |
-| Scanner connections filtered out | 18,613 |
+| Scanner connections filtered out | 22,012 |
 
 **Attack-depth funnel**
 
 | Tier | Sessions | Meaning |
 |---|---|---|
-| Scan | 18,613 | Connected, never tried to log in |
-| Login attempt | 1,071 | Tried credentials, never got in |
-| Access | 14,516 | Logged in, did nothing |
-| Hands-on | 214,638 | Logged in and ran commands or downloaded files |
+| Scan | 22,012 | Connected, never tried to log in |
+| Login attempt | 1,079 | Tried credentials, never got in |
+| Access | 17,175 | Logged in, did nothing |
+| Hands-on | 228,280 | Logged in and ran commands or downloaded files |
 
 **ATT&CK techniques observed** (sessions)
 
-- T1078 Valid Accounts (229,154)
-- T1059.004 Unix Shell (214,616)
-- T1082 System Information Discovery (106,041)
-- T1222.002 Linux File Permissions Modification (3,229)
-- T1070 Indicator Removal (1,221)
-- T1110 Brute Force (950)
-- T1098.004 SSH Authorized Keys (683)
-- T1105 Ingress Tool Transfer (385)
+- T1078 Valid Accounts (245,455)
+- T1059.004 Unix Shell (228,256)
+- T1082 System Information Discovery (108,728)
+- T1222.002 Linux File Permissions Modification (3,266)
+- T1070 Indicator Removal (1,254)
+- T1110 Brute Force (956)
+- T1098.004 SSH Authorized Keys (687)
+- T1105 Ingress Tool Transfer (389)
 - T1053.003 Cron (36)
 
 **Top source countries** (unique attacker IPs; location of the attacking machine, usually an infected device)
 
-- China (594 unique IPs)
-- South Korea (330 unique IPs)
-- United States (323 unique IPs)
-- Brazil (251 unique IPs)
-- Russia (246 unique IPs)
+- China (601 unique IPs)
+- United States (335 unique IPs)
+- South Korea (335 unique IPs)
+- Brazil (253 unique IPs)
+- Russia (251 unique IPs)
 
 **Most-tried credentials**
 
-- root / 5up (5,036)
-- admin / firetide (5,010)
-- default / tluafed (4,818)
-- root / arris (4,612)
-- admin / admin (4,540)
+- admin / firetide (5,708)
+- default / tluafed (5,628)
+- root / 5up (5,550)
+- root / arris (5,260)
+- admin / admin (4,554)
 
 <details><summary>Daily growth</summary>
 
@@ -95,6 +95,7 @@ _Last updated 2026-12-08 · 33 days of collection · updated automatically every
 | 2026-12-06 | 199697 | 3416 | 188570 | 125 | 85 |
 | 2026-12-07 | 214191 | 3551 | 200910 | 125 | 88 |
 | 2026-12-08 | 230225 | 3649 | 214638 | 126 | 89 |
+| 2026-12-09 | 246534 | 3719 | 228280 | 127 | 89 |
 
 </details>
 <!-- STATS:END -->
