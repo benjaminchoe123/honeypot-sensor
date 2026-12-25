@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-17",
- "days": 42,
+ "updated": "2026-12-24",
+ "days": 50,
  "kpis": {
-  "attacker_sessions": 358281,
-  "attacker_ips": 4195,
-  "countries": 130,
-  "campaigns": 3134,
-  "samples": 125,
+  "attacker_sessions": 514911,
+  "attacker_ips": 4710,
+  "countries": 138,
+  "campaigns": 3322,
+  "samples": 137,
   "techniques": 9,
-  "hands_on": 315805,
-  "logins_ok": 357059,
-  "scans": 87450,
-  "ssh": 153633,
-  "telnet": 204648,
-  "top_campaign_ips": 364,
-  "connections": 445731
+  "hands_on": 443557,
+  "logins_ok": 513525,
+  "scans": 154675,
+  "ssh": 177071,
+  "telnet": 337840,
+  "top_campaign_ips": 374,
+  "connections": 669586
  },
  "funnel": {
-  "connections": 445731,
-  "scans": 87450,
-  "tried_login": 358281,
-  "shell": 315805
+  "connections": 669586,
+  "scans": 154675,
+  "tried_login": 514911,
+  "shell": 443557
  },
  "daily": [
   {
@@ -230,8 +230,43 @@
   },
   {
    "date": "2026-12-17",
-   "sessions": 15044,
+   "sessions": 15050,
    "new_ips": 56
+  },
+  {
+   "date": "2026-12-18",
+   "sessions": 19041,
+   "new_ips": 69
+  },
+  {
+   "date": "2026-12-19",
+   "sessions": 19961,
+   "new_ips": 107
+  },
+  {
+   "date": "2026-12-20",
+   "sessions": 20199,
+   "new_ips": 65
+  },
+  {
+   "date": "2026-12-21",
+   "sessions": 21654,
+   "new_ips": 64
+  },
+  {
+   "date": "2026-12-22",
+   "sessions": 19345,
+   "new_ips": 80
+  },
+  {
+   "date": "2026-12-23",
+   "sessions": 25299,
+   "new_ips": 57
+  },
+  {
+   "date": "2026-12-24",
+   "sessions": 26629,
+   "new_ips": 67
   }
  ],
  "history": [
@@ -522,6 +557,15 @@
    "countries": 130,
    "campaigns": 3134,
    "samples": 125
+  },
+  {
+   "date": "2026-12-24",
+   "attacker_sessions": 514911,
+   "attacker_ips": 4710,
+   "hands_on": 443557,
+   "countries": 138,
+   "campaigns": 3322,
+   "samples": 137
   }
  ],
  "countries": [
@@ -529,176 +573,190 @@
    "name": "China",
    "cc": "CN",
    "atlas_id": "156",
-   "ips": 688,
-   "sessions": 4087
+   "ips": 762,
+   "sessions": 4211
   },
   {
    "name": "United States",
    "cc": "US",
    "atlas_id": "840",
-   "ips": 382,
-   "sessions": 5164
+   "ips": 445,
+   "sessions": 5406
   },
   {
    "name": "South Korea",
    "cc": "KR",
    "atlas_id": "410",
-   "ips": 360,
-   "sessions": 2915
+   "ips": 373,
+   "sessions": 3068
   },
   {
    "name": "Russia",
    "cc": "RU",
    "atlas_id": "643",
-   "ips": 278,
-   "sessions": 677
+   "ips": 316,
+   "sessions": 738
   },
   {
    "name": "Brazil",
    "cc": "BR",
    "atlas_id": "076",
-   "ips": 271,
-   "sessions": 772
+   "ips": 297,
+   "sessions": 823
   },
   {
    "name": "India",
    "cc": "IN",
    "atlas_id": "356",
-   "ips": 210,
-   "sessions": 694
+   "ips": 250,
+   "sessions": 790
   },
   {
    "name": "Ukraine",
    "cc": "UA",
    "atlas_id": "804",
-   "ips": 147,
-   "sessions": 438
+   "ips": 173,
+   "sessions": 469
   },
   {
    "name": "Hong Kong",
    "cc": "HK",
    "atlas_id": "344",
-   "ips": 114,
-   "sessions": 1463
-  },
-  {
-   "name": "The Netherlands",
-   "cc": "NL",
-   "atlas_id": "528",
-   "ips": 100,
-   "sessions": 82749
+   "ips": 135,
+   "sessions": 1542
   },
   {
    "name": "France",
    "cc": "FR",
    "atlas_id": "250",
-   "ips": 98,
-   "sessions": 33705
+   "ips": 116,
+   "sessions": 54404
+  },
+  {
+   "name": "The Netherlands",
+   "cc": "NL",
+   "atlas_id": "528",
+   "ips": 103,
+   "sessions": 83210
   },
   {
    "name": "Taiwan",
    "cc": "TW",
    "atlas_id": "158",
-   "ips": 90,
-   "sessions": 347
+   "ips": 99,
+   "sessions": 360
   },
   {
    "name": "Belgium",
    "cc": "BE",
    "atlas_id": "056",
-   "ips": 80,
-   "sessions": 168
-  },
-  {
-   "name": "Sweden",
-   "cc": "SE",
-   "atlas_id": "752",
-   "ips": 80,
-   "sessions": 326
+   "ips": 94,
+   "sessions": 201
   },
   {
    "name": "Argentina",
    "cc": "AR",
    "atlas_id": "032",
-   "ips": 77,
-   "sessions": 99
+   "ips": 89,
+   "sessions": 114
+  },
+  {
+   "name": "Sweden",
+   "cc": "SE",
+   "atlas_id": "752",
+   "ips": 83,
+   "sessions": 334
   },
   {
    "name": "Vietnam",
    "cc": "VN",
    "atlas_id": "704",
-   "ips": 74,
-   "sessions": 195084
+   "ips": 82,
+   "sessions": 327736
   },
   {
    "name": "Indonesia",
    "cc": "ID",
    "atlas_id": "360",
-   "ips": 67,
-   "sessions": 280
-  },
-  {
-   "name": "Mexico",
-   "cc": "MX",
-   "atlas_id": "484",
-   "ips": 53,
-   "sessions": 91
-  },
-  {
-   "name": "Germany",
-   "cc": "DE",
-   "atlas_id": "276",
-   "ips": 51,
-   "sessions": 1425
+   "ips": 81,
+   "sessions": 325
   },
   {
    "name": "Singapore",
    "cc": "SG",
    "atlas_id": "702",
-   "ips": 49,
-   "sessions": 986
+   "ips": 60,
+   "sessions": 1169
   },
   {
-   "name": "Malaysia",
-   "cc": "MY",
-   "atlas_id": "458",
-   "ips": 41,
-   "sessions": 1262
+   "name": "Germany",
+   "cc": "DE",
+   "atlas_id": "276",
+   "ips": 58,
+   "sessions": 1765
+  },
+  {
+   "name": "Mexico",
+   "cc": "MX",
+   "atlas_id": "484",
+   "ips": 58,
+   "sessions": 107
   },
   {
    "name": "Japan",
    "cc": "JP",
    "atlas_id": "392",
-   "ips": 40,
-   "sessions": 13634
-  },
-  {
-   "name": "Iraq",
-   "cc": "IQ",
-   "atlas_id": "368",
-   "ips": 39,
-   "sessions": 230
+   "ips": 50,
+   "sessions": 13658
   },
   {
    "name": "Canada",
    "cc": "CA",
    "atlas_id": "124",
-   "ips": 37,
-   "sessions": 76
+   "ips": 45,
+   "sessions": 91
+  },
+  {
+   "name": "Malaysia",
+   "cc": "MY",
+   "atlas_id": "458",
+   "ips": 43,
+   "sessions": 1269
+  },
+  {
+   "name": "Iraq",
+   "cc": "IQ",
+   "atlas_id": "368",
+   "ips": 40,
+   "sessions": 232
   },
   {
    "name": "United Kingdom",
    "cc": "GB",
    "atlas_id": "826",
-   "ips": 33,
-   "sessions": 2215
+   "ips": 36,
+   "sessions": 2658
+  },
+  {
+   "name": "Colombia",
+   "cc": "CO",
+   "atlas_id": "170",
+   "ips": 35,
+   "sessions": 67
   },
   {
    "name": "Thailand",
    "cc": "TH",
    "atlas_id": "764",
-   "ips": 29,
-   "sessions": 58
+   "ips": 32,
+   "sessions": 67
+  },
+  {
+   "name": "Chile",
+   "cc": "CL",
+   "atlas_id": "152",
+   "ips": 30,
+   "sessions": 51
   },
   {
    "name": "Uzbekistan",
@@ -708,130 +766,123 @@
    "sessions": 45
   },
   {
-   "name": "Chile",
-   "cc": "CL",
-   "atlas_id": "152",
-   "ips": 28,
-   "sessions": 46
-  },
-  {
-   "name": "Colombia",
-   "cc": "CO",
-   "atlas_id": "170",
-   "ips": 27,
-   "sessions": 45
-  },
-  {
    "name": "Italy",
    "cc": "IT",
    "atlas_id": "380",
-   "ips": 25,
-   "sessions": 50
+   "ips": 27,
+   "sessions": 56
+  },
+  {
+   "name": "Bangladesh",
+   "cc": "BD",
+   "atlas_id": "050",
+   "ips": 24,
+   "sessions": 439
+  },
+  {
+   "name": "Pakistan",
+   "cc": "PK",
+   "atlas_id": "586",
+   "ips": 24,
+   "sessions": 34
+  },
+  {
+   "name": "Egypt",
+   "cc": "EG",
+   "atlas_id": "818",
+   "ips": 24,
+   "sessions": 41
   },
   {
    "name": "South Africa",
    "cc": "ZA",
    "atlas_id": "710",
    "ips": 23,
-   "sessions": 46
-  },
-  {
-   "name": "Bangladesh",
-   "cc": "BD",
-   "atlas_id": "050",
-   "ips": 23,
-   "sessions": 433
-  },
-  {
-   "name": "Egypt",
-   "cc": "EG",
-   "atlas_id": "818",
-   "ips": 22,
-   "sessions": 36
-  },
-  {
-   "name": "Pakistan",
-   "cc": "PK",
-   "atlas_id": "586",
-   "ips": 21,
-   "sessions": 29
-  },
-  {
-   "name": "Spain",
-   "cc": "ES",
-   "atlas_id": "724",
-   "ips": 18,
-   "sessions": 76
+   "sessions": 50
   },
   {
    "name": "Finland",
    "cc": "FI",
    "atlas_id": "246",
-   "ips": 18,
-   "sessions": 88
+   "ips": 21,
+   "sessions": 97
+  },
+  {
+   "name": "Spain",
+   "cc": "ES",
+   "atlas_id": "724",
+   "ips": 20,
+   "sessions": 79
+  },
+  {
+   "name": "Azerbaijan",
+   "cc": "AZ",
+   "atlas_id": "031",
+   "ips": 20,
+   "sessions": 33
   },
   {
    "name": "Ethiopia",
    "cc": "ET",
    "atlas_id": "231",
    "ips": 18,
-   "sessions": 77
-  },
-  {
-   "name": "Andorra",
-   "cc": "AD",
-   "atlas_id": "020",
-   "ips": 16,
-   "sessions": 3305
-  },
-  {
-   "name": "Netherlands",
-   "cc": "NL",
-   "atlas_id": "528",
-   "ips": 16,
-   "sessions": 43
+   "sessions": 78
   },
   {
    "name": "Venezuela",
    "cc": "VE",
    "atlas_id": "862",
-   "ips": 15,
-   "sessions": 18
+   "ips": 17,
+   "sessions": 20
+  },
+  {
+   "name": "Netherlands",
+   "cc": "NL",
+   "atlas_id": "528",
+   "ips": 17,
+   "sessions": 47
+  },
+  {
+   "name": "Andorra",
+   "cc": "AD",
+   "atlas_id": "020",
+   "ips": 17,
+   "sessions": 3857
+  },
+  {
+   "name": "Turkey",
+   "cc": "TR",
+   "atlas_id": "792",
+   "ips": 16,
+   "sessions": 141
   },
   {
    "name": "Israel",
    "cc": "IL",
    "atlas_id": "376",
-   "ips": 14,
-   "sessions": 25
+   "ips": 15,
+   "sessions": 27
   },
   {
-   "name": "Azerbaijan",
-   "cc": "AZ",
-   "atlas_id": "031",
-   "ips": 14,
-   "sessions": 25
+   "name": "Ecuador",
+   "cc": "EC",
+   "atlas_id": "218",
+   "ips": 15,
+   "sessions": 18
   },
   {
    "name": "Poland",
    "cc": "PL",
    "atlas_id": "616",
    "ips": 14,
-   "sessions": 408
+   "sessions": 410
   },
   {
-   "name": "Turkey",
-   "cc": "TR",
-   "atlas_id": "792",
-   "ips": 14,
-   "sessions": 138
-  },
-  {
-   "name": "Ecuador",
-   "cc": "EC",
-   "atlas_id": "218",
+   "name": "Kazakhstan",
+   "cc": "KZ",
+   "atlas_id": "398",
    "ips": 13,
-   "sessions": 15
+   "sessions": 34
   },
   {
    "name": "Portugal",
@@ -844,15 +895,8 @@
    "name": "Türkiye",
    "cc": "TR",
    "atlas_id": "792",
-   "ips": 12,
-   "sessions": 22
-  },
-  {
-   "name": "Philippines",
-   "cc": "PH",
-   "atlas_id": "608",
-   "ips": 12,
-   "sessions": 2368
+   "ips": 13,
+   "sessions": 24
   },
   {
    "name": "Slovenia",
@@ -862,11 +906,32 @@
    "sessions": 102
   },
   {
+   "name": "Philippines",
+   "cc": "PH",
+   "atlas_id": "608",
+   "ips": 12,
+   "sessions": 2370
+  },
+  {
+   "name": "Australia",
+   "cc": "AU",
+   "atlas_id": "036",
+   "ips": 12,
+   "sessions": 43
+  },
+  {
+   "name": "Bolivia",
+   "cc": "BO",
+   "atlas_id": "068",
+   "ips": 11,
+   "sessions": 24
+  },
+  {
    "name": "Morocco",
    "cc": "MA",
    "atlas_id": "504",
    "ips": 11,
-   "sessions": 19
+   "sessions": 21
   },
   {
    "name": "Senegal",
@@ -876,25 +941,32 @@
    "sessions": 33
   },
   {
-   "name": "Kazakhstan",
-   "cc": "KZ",
-   "atlas_id": "398",
-   "ips": 11,
-   "sessions": 31
+   "name": "Bulgaria",
+   "cc": "BG",
+   "atlas_id": "100",
+   "ips": 10,
+   "sessions": 14
   },
   {
-   "name": "Bolivia",
-   "cc": "BO",
-   "atlas_id": "068",
-   "ips": 11,
+   "name": "Peru",
+   "cc": "PE",
+   "atlas_id": "604",
+   "ips": 9,
    "sessions": 22
   },
   {
-   "name": "Australia",
-   "cc": "AU",
-   "atlas_id": "036",
-   "ips": 10,
-   "sessions": 39
+   "name": "Nigeria",
+   "cc": "NG",
+   "atlas_id": "566",
+   "ips": 9,
+   "sessions": 109
+  },
+  {
+   "name": "Latvia",
+   "cc": "LV",
+   "atlas_id": "428",
+   "ips": 9,
+   "sessions": 22
   },
   {
    "name": "Lithuania",
@@ -904,39 +976,25 @@
    "sessions": 15
   },
   {
-   "name": "Nigeria",
-   "cc": "NG",
-   "atlas_id": "566",
-   "ips": 9,
-   "sessions": 99
-  },
-  {
-   "name": "Peru",
-   "cc": "PE",
-   "atlas_id": "604",
-   "ips": 8,
-   "sessions": 19
-  },
-  {
-   "name": "Bulgaria",
-   "cc": "BG",
-   "atlas_id": "100",
-   "ips": 8,
-   "sessions": 12
-  },
-  {
-   "name": "Latvia",
-   "cc": "LV",
-   "atlas_id": "428",
-   "ips": 8,
-   "sessions": 21
-  },
-  {
    "name": "Switzerland",
    "cc": "CH",
    "atlas_id": "756",
    "ips": 8,
-   "sessions": 761
+   "sessions": 763
+  },
+  {
+   "name": "Myanmar",
+   "cc": "MM",
+   "atlas_id": "104",
+   "ips": 8,
+   "sessions": 11
+  },
+  {
+   "name": "Kenya",
+   "cc": "KE",
+   "atlas_id": "404",
+   "ips": 7,
+   "sessions": 11
   },
   {
    "name": "Afghanistan",
@@ -946,67 +1004,32 @@
    "sessions": 12
   },
   {
-   "name": "Georgia",
-   "cc": "GE",
-   "atlas_id": "268",
+   "name": "Cameroon",
+   "cc": "CM",
+   "atlas_id": "120",
    "ips": 6,
-   "sessions": 8
-  },
-  {
-   "name": "Albania",
-   "cc": "AL",
-   "atlas_id": "008",
-   "ips": 5,
-   "sessions": 6
-  },
-  {
-   "name": "Myanmar",
-   "cc": "MM",
-   "atlas_id": "104",
-   "ips": 5,
-   "sessions": 6
-  },
-  {
-   "name": "Estonia",
-   "cc": "EE",
-   "atlas_id": "233",
-   "ips": 5,
-   "sessions": 16
-  },
-  {
-   "name": "Panama",
-   "cc": "PA",
-   "atlas_id": "591",
-   "ips": 5,
-   "sessions": 40
-  },
-  {
-   "name": "Kenya",
-   "cc": "KE",
-   "atlas_id": "404",
-   "ips": 5,
-   "sessions": 8
-  },
-  {
-   "name": "Czechia",
-   "cc": "CZ",
-   "atlas_id": "203",
-   "ips": 5,
-   "sessions": 9
+   "sessions": 24
   },
   {
    "name": "Ireland",
    "cc": "IE",
    "atlas_id": "372",
-   "ips": 5,
-   "sessions": 5
+   "ips": 6,
+   "sessions": 7
   },
   {
-   "name": "Tanzania",
-   "cc": "TZ",
-   "atlas_id": "834",
-   "ips": 5,
-   "sessions": 10
+   "name": "Mozambique",
+   "cc": "MZ",
+   "atlas_id": "508",
+   "ips": 6,
+   "sessions": 7
+  },
+  {
+   "name": "Georgia",
+   "cc": "GE",
+   "atlas_id": "268",
+   "ips": 6,
+   "sessions": 8
   },
   {
    "name": "Zambia",
@@ -1016,60 +1039,81 @@
    "sessions": 92
   },
   {
-   "name": "Armenia",
-   "cc": "AM",
-   "atlas_id": "051",
-   "ips": 4,
-   "sessions": 4
-  },
-  {
    "name": "Hungary",
    "cc": "HU",
    "atlas_id": "348",
-   "ips": 4,
-   "sessions": 259
+   "ips": 5,
+   "sessions": 329
   },
   {
-   "name": "Mauritius",
-   "cc": "MU",
-   "atlas_id": "480",
-   "ips": 4,
-   "sessions": 4
+   "name": "Syria",
+   "cc": "SY",
+   "atlas_id": "760",
+   "ips": 5,
+   "sessions": 14
   },
   {
-   "name": "Macao",
-   "cc": "MO",
-   "atlas_id": "446",
-   "ips": 4,
+   "name": "Estonia",
+   "cc": "EE",
+   "atlas_id": "233",
+   "ips": 5,
    "sessions": 16
+  },
+  {
+   "name": "United Arab Emirates",
+   "cc": "AE",
+   "atlas_id": "784",
+   "ips": 5,
+   "sessions": 9
+  },
+  {
+   "name": "Tanzania",
+   "cc": "TZ",
+   "atlas_id": "834",
+   "ips": 5,
+   "sessions": 14
+  },
+  {
+   "name": "Panama",
+   "cc": "PA",
+   "atlas_id": "591",
+   "ips": 5,
+   "sessions": 40
+  },
+  {
+   "name": "Czechia",
+   "cc": "CZ",
+   "atlas_id": "203",
+   "ips": 5,
+   "sessions": 9
   },
   {
    "name": "Cambodia",
    "cc": "KH",
    "atlas_id": "116",
-   "ips": 4,
-   "sessions": 9
+   "ips": 5,
+   "sessions": 10
   },
   {
-   "name": "Mozambique",
-   "cc": "MZ",
-   "atlas_id": "508",
-   "ips": 4,
-   "sessions": 5
+   "name": "Albania",
+   "cc": "AL",
+   "atlas_id": "008",
+   "ips": 5,
+   "sessions": 6
   },
   {
    "name": "Moldova",
    "cc": "MD",
    "atlas_id": "498",
-   "ips": 4,
-   "sessions": 16
+   "ips": 5,
+   "sessions": 17
   },
   {
-   "name": "Norway",
-   "cc": "NO",
-   "atlas_id": "578",
+   "name": "New Zealand",
+   "cc": "NZ",
+   "atlas_id": "554",
    "ips": 4,
-   "sessions": 31
+   "sessions": 4
   },
   {
    "name": "Romania",
@@ -1079,25 +1123,53 @@
    "sessions": 8
   },
   {
-   "name": "United Arab Emirates",
-   "cc": "AE",
-   "atlas_id": "784",
+   "name": "Norway",
+   "cc": "NO",
+   "atlas_id": "578",
+   "ips": 4,
+   "sessions": 31
+  },
+  {
+   "name": "Dominican Republic",
+   "cc": "DO",
+   "atlas_id": "214",
+   "ips": 4,
+   "sessions": 10
+  },
+  {
+   "name": "Armenia",
+   "cc": "AM",
+   "atlas_id": "051",
+   "ips": 4,
+   "sessions": 4
+  },
+  {
+   "name": "Ghana",
+   "cc": "GH",
+   "atlas_id": "288",
    "ips": 4,
    "sessions": 7
   },
   {
-   "name": "Bosnia and Herzegovina",
-   "cc": "BA",
-   "atlas_id": "070",
-   "ips": 3,
-   "sessions": 14
+   "name": "Mauritius",
+   "cc": "MU",
+   "atlas_id": "480",
+   "ips": 4,
+   "sessions": 4
   },
   {
-   "name": "Angola",
-   "cc": "AO",
-   "atlas_id": "024",
-   "ips": 3,
-   "sessions": 11
+   "name": "Greece",
+   "cc": "GR",
+   "atlas_id": "300",
+   "ips": 4,
+   "sessions": 7
+  },
+  {
+   "name": "Macao",
+   "cc": "MO",
+   "atlas_id": "446",
+   "ips": 4,
+   "sessions": 18
   },
   {
    "name": "Belarus",
@@ -1107,60 +1179,11 @@
    "sessions": 3
   },
   {
-   "name": "Tunisia",
-   "cc": "TN",
-   "atlas_id": "788",
-   "ips": 3,
-   "sessions": 17
-  },
-  {
-   "name": "Rwanda",
-   "cc": "RW",
-   "atlas_id": "646",
-   "ips": 3,
-   "sessions": 12
-  },
-  {
-   "name": "Cameroon",
-   "cc": "CM",
-   "atlas_id": "120",
-   "ips": 3,
-   "sessions": 8
-  },
-  {
-   "name": "Dominican Republic",
-   "cc": "DO",
-   "atlas_id": "214",
-   "ips": 3,
-   "sessions": 8
-  },
-  {
-   "name": "Malta",
-   "cc": "MT",
-   "atlas_id": "470",
-   "ips": 3,
-   "sessions": 5
-  },
-  {
-   "name": "Syria",
-   "cc": "SY",
-   "atlas_id": "760",
+   "name": "Angola",
+   "cc": "AO",
+   "atlas_id": "024",
    "ips": 3,
    "sessions": 11
-  },
-  {
-   "name": "Greece",
-   "cc": "GR",
-   "atlas_id": "300",
-   "ips": 3,
-   "sessions": 6
-  },
-  {
-   "name": "Ghana",
-   "cc": "GH",
-   "atlas_id": "288",
-   "ips": 3,
-   "sessions": 4
   },
   {
    "name": "Sri Lanka",
@@ -1170,39 +1193,60 @@
    "sessions": 18
   },
   {
-   "name": "New Zealand",
-   "cc": "NZ",
-   "atlas_id": "554",
+   "name": "Rwanda",
+   "cc": "RW",
+   "atlas_id": "646",
    "ips": 3,
-   "sessions": 3
+   "sessions": 12
   },
   {
-   "name": "Libya",
-   "cc": "LY",
-   "atlas_id": "434",
-   "ips": 2,
-   "sessions": 7
+   "name": "Malta",
+   "cc": "MT",
+   "atlas_id": "470",
+   "ips": 3,
+   "sessions": 5
   },
   {
-   "name": "Zimbabwe",
-   "cc": "ZW",
-   "atlas_id": "716",
-   "ips": 2,
+   "name": "Puerto Rico",
+   "cc": "PR",
+   "atlas_id": "630",
+   "ips": 3,
    "sessions": 4
+  },
+  {
+   "name": "Serbia",
+   "cc": "RS",
+   "atlas_id": "688",
+   "ips": 3,
+   "sessions": 4
+  },
+  {
+   "name": "Honduras",
+   "cc": "HN",
+   "atlas_id": "340",
+   "ips": 3,
+   "sessions": 4
+  },
+  {
+   "name": "Tunisia",
+   "cc": "TN",
+   "atlas_id": "788",
+   "ips": 3,
+   "sessions": 17
+  },
+  {
+   "name": "Bosnia and Herzegovina",
+   "cc": "BA",
+   "atlas_id": "070",
+   "ips": 3,
+   "sessions": 14
   },
   {
    "name": "Luxembourg",
    "cc": "LU",
    "atlas_id": "442",
    "ips": 2,
-   "sessions": 16
-  },
-  {
-   "name": "Paraguay",
-   "cc": "PY",
-   "atlas_id": "600",
-   "ips": 2,
-   "sessions": 2
+   "sessions": 24
   },
   {
    "name": "Brunei",
@@ -1212,32 +1256,11 @@
    "sessions": 3
   },
   {
-   "name": "Puerto Rico",
-   "cc": "PR",
-   "atlas_id": "630",
+   "name": "Botswana",
+   "cc": "BW",
+   "atlas_id": "072",
    "ips": 2,
-   "sessions": 3
-  },
-  {
-   "name": "Togo",
-   "cc": "TG",
-   "atlas_id": "768",
-   "ips": 2,
-   "sessions": 2
-  },
-  {
-   "name": "Honduras",
-   "cc": "HN",
-   "atlas_id": "340",
-   "ips": 2,
-   "sessions": 2
-  },
-  {
-   "name": "Serbia",
-   "cc": "RS",
-   "atlas_id": "688",
-   "ips": 2,
-   "sessions": 3
+   "sessions": 6
   },
   {
    "name": "Lebanon",
@@ -1247,11 +1270,18 @@
    "sessions": 10
   },
   {
-   "name": "Costa Rica",
-   "cc": "CR",
-   "atlas_id": "188",
+   "name": "Zimbabwe",
+   "cc": "ZW",
+   "atlas_id": "716",
    "ips": 2,
-   "sessions": 2
+   "sessions": 4
+  },
+  {
+   "name": "Austria",
+   "cc": "AT",
+   "atlas_id": "040",
+   "ips": 2,
+   "sessions": 3
   },
   {
    "name": "Uganda",
@@ -1261,25 +1291,46 @@
    "sessions": 2
   },
   {
-   "name": "Tajikistan",
-   "cc": "TJ",
-   "atlas_id": "762",
-   "ips": 1,
-   "sessions": 2
-  },
-  {
-   "name": "Nepal",
-   "cc": "NP",
-   "atlas_id": "524",
-   "ips": 1,
+   "name": "Guatemala",
+   "cc": "GT",
+   "atlas_id": "320",
+   "ips": 2,
    "sessions": 3
   },
   {
-   "name": "Mali",
-   "cc": "ML",
-   "atlas_id": "466",
-   "ips": 1,
-   "sessions": 1
+   "name": "Paraguay",
+   "cc": "PY",
+   "atlas_id": "600",
+   "ips": 2,
+   "sessions": 2
+  },
+  {
+   "name": "Libya",
+   "cc": "LY",
+   "atlas_id": "434",
+   "ips": 2,
+   "sessions": 7
+  },
+  {
+   "name": "Ivory Coast",
+   "cc": "CI",
+   "atlas_id": "384",
+   "ips": 2,
+   "sessions": 4
+  },
+  {
+   "name": "Costa Rica",
+   "cc": "CR",
+   "atlas_id": "188",
+   "ips": 2,
+   "sessions": 2
+  },
+  {
+   "name": "Togo",
+   "cc": "TG",
+   "atlas_id": "768",
+   "ips": 2,
+   "sessions": 2
   },
   {
    "name": "Democratic Republic of the Congo",
@@ -1289,46 +1340,11 @@
    "sessions": 3
   },
   {
-   "name": "Austria",
-   "cc": "AT",
-   "atlas_id": "040",
-   "ips": 1,
-   "sessions": 1
-  },
-  {
-   "name": "Guadeloupe",
-   "cc": "GP",
-   "atlas_id": "312",
-   "ips": 1,
-   "sessions": 1
-  },
-  {
-   "name": "Kuwait",
-   "cc": "KW",
-   "atlas_id": "414",
-   "ips": 1,
-   "sessions": 6
-  },
-  {
-   "name": "Gabon",
-   "cc": "GA",
-   "atlas_id": "266",
-   "ips": 1,
-   "sessions": 1
-  },
-  {
    "name": "Algeria",
    "cc": "DZ",
    "atlas_id": "012",
    "ips": 1,
    "sessions": 3
-  },
-  {
-   "name": "Burkina Faso",
-   "cc": "BF",
-   "atlas_id": "854",
-   "ips": 1,
-   "sessions": 1
   },
   {
    "name": "Cabo Verde",
@@ -1338,72 +1354,23 @@
    "sessions": 1
   },
   {
-   "name": "Jordan",
-   "cc": "JO",
-   "atlas_id": "400",
+   "name": "El Salvador",
+   "cc": "SV",
+   "atlas_id": "222",
    "ips": 1,
    "sessions": 1
   },
   {
-   "name": "Botswana",
-   "cc": "BW",
-   "atlas_id": "072",
-   "ips": 1,
-   "sessions": 4
-  },
-  {
-   "name": "Uruguay",
-   "cc": "UY",
-   "atlas_id": "858",
-   "ips": 1,
-   "sessions": 1
-  },
-  {
-   "name": "Palestine",
-   "cc": "PS",
-   "atlas_id": "275",
-   "ips": 1,
-   "sessions": 1
-  },
-  {
-   "name": "Malawi",
-   "cc": "MW",
-   "atlas_id": "454",
-   "ips": 1,
-   "sessions": 1
-  },
-  {
-   "name": "Bahrain",
-   "cc": "BH",
-   "atlas_id": "048",
+   "name": "North Macedonia",
+   "cc": "MK",
+   "atlas_id": "807",
    "ips": 1,
    "sessions": 2
-  },
-  {
-   "name": "Eswatini",
-   "cc": "SZ",
-   "atlas_id": "748",
-   "ips": 1,
-   "sessions": 2
-  },
-  {
-   "name": "Lesotho",
-   "cc": "LS",
-   "atlas_id": "426",
-   "ips": 1,
-   "sessions": 1
   },
   {
    "name": "Bhutan",
    "cc": "BT",
    "atlas_id": "064",
-   "ips": 1,
-   "sessions": 1
-  },
-  {
-   "name": "Isle of Man",
-   "cc": "IM",
-   "atlas_id": "833",
    "ips": 1,
    "sessions": 1
   },
@@ -1415,11 +1382,53 @@
    "sessions": 2
   },
   {
-   "name": "El Salvador",
-   "cc": "SV",
-   "atlas_id": "222",
+   "name": "Guadeloupe",
+   "cc": "GP",
+   "atlas_id": "312",
    "ips": 1,
    "sessions": 1
+  },
+  {
+   "name": "Eswatini",
+   "cc": "SZ",
+   "atlas_id": "748",
+   "ips": 1,
+   "sessions": 2
+  },
+  {
+   "name": "Uruguay",
+   "cc": "UY",
+   "atlas_id": "858",
+   "ips": 1,
+   "sessions": 1
+  },
+  {
+   "name": "Isle of Man",
+   "cc": "IM",
+   "atlas_id": "833",
+   "ips": 1,
+   "sessions": 1
+  },
+  {
+   "name": "Seychelles",
+   "cc": "SC",
+   "atlas_id": "690",
+   "ips": 1,
+   "sessions": 2
+  },
+  {
+   "name": "Burkina Faso",
+   "cc": "BF",
+   "atlas_id": "854",
+   "ips": 1,
+   "sessions": 1
+  },
+  {
+   "name": "Bahrain",
+   "cc": "BH",
+   "atlas_id": "048",
+   "ips": 1,
+   "sessions": 2
   },
   {
    "name": "Iceland",
@@ -1429,74 +1438,165 @@
    "sessions": 1
   },
   {
-   "name": "Ivory Coast",
-   "cc": "CI",
-   "atlas_id": "384",
+   "name": "Malawi",
+   "cc": "MW",
+   "atlas_id": "454",
+   "ips": 1,
+   "sessions": 1
+  },
+  {
+   "name": "Palestine",
+   "cc": "PS",
+   "atlas_id": "275",
+   "ips": 1,
+   "sessions": 1
+  },
+  {
+   "name": "Montenegro",
+   "cc": "ME",
+   "atlas_id": "499",
+   "ips": 1,
+   "sessions": 1
+  },
+  {
+   "name": "Kuwait",
+   "cc": "KW",
+   "atlas_id": "414",
+   "ips": 1,
+   "sessions": 10
+  },
+  {
+   "name": "Gabon",
+   "cc": "GA",
+   "atlas_id": "266",
+   "ips": 1,
+   "sessions": 1
+  },
+  {
+   "name": "Cyprus",
+   "cc": "CY",
+   "atlas_id": "196",
+   "ips": 1,
+   "sessions": 1
+  },
+  {
+   "name": "Tajikistan",
+   "cc": "TJ",
+   "atlas_id": "762",
    "ips": 1,
    "sessions": 2
+  },
+  {
+   "name": "Kyrgyzstan",
+   "cc": "KG",
+   "atlas_id": "417",
+   "ips": 1,
+   "sessions": 2
+  },
+  {
+   "name": "Iran",
+   "cc": "IR",
+   "atlas_id": "364",
+   "ips": 1,
+   "sessions": 1
+  },
+  {
+   "name": "Nepal",
+   "cc": "NP",
+   "atlas_id": "524",
+   "ips": 1,
+   "sessions": 3
+  },
+  {
+   "name": "Mongolia",
+   "cc": "MN",
+   "atlas_id": "496",
+   "ips": 1,
+   "sessions": 1
+  },
+  {
+   "name": "Lesotho",
+   "cc": "LS",
+   "atlas_id": "426",
+   "ips": 1,
+   "sessions": 1
+  },
+  {
+   "name": "Jordan",
+   "cc": "JO",
+   "atlas_id": "400",
+   "ips": 1,
+   "sessions": 1
+  },
+  {
+   "name": "Mali",
+   "cc": "ML",
+   "atlas_id": "466",
+   "ips": 1,
+   "sessions": 1
   }
  ],
  "techniques": [
   {
    "id": "T1078",
    "name": "Valid Accounts",
-   "sessions": 357059,
+   "sessions": 513525,
    "meaning": "Logged in with a real (here: default or guessed) username and password",
    "common": true
   },
   {
    "id": "T1059.004",
    "name": "Unix Shell",
-   "sessions": 315778,
+   "sessions": 443522,
    "meaning": "Ran commands in a Linux shell",
    "common": true
   },
   {
    "id": "T1082",
    "name": "System Information Discovery",
-   "sessions": 126024,
+   "sessions": 147701,
    "meaning": "Checked the CPU, OS or device type, usually to pick the right malware build",
    "common": false
   },
   {
    "id": "T1222.002",
    "name": "Linux File Permissions Modification",
-   "sessions": 3702,
+   "sessions": 3810,
    "meaning": "Changed file permissions, usually to make a dropped file executable",
    "common": false
   },
   {
    "id": "T1070",
    "name": "Indicator Removal",
-   "sessions": 1584,
+   "sessions": 1672,
    "meaning": "Deleted files or shell history to cover its tracks",
    "common": false
   },
   {
    "id": "T1110",
    "name": "Brute Force",
-   "sessions": 1067,
+   "sessions": 1219,
    "meaning": "Kept guessing passwords from the same IP",
    "common": false
   },
   {
    "id": "T1098.004",
    "name": "SSH Authorized Keys",
-   "sessions": 816,
+   "sessions": 856,
    "meaning": "Added its own SSH key so it can log back in later",
    "common": false
   },
   {
    "id": "T1105",
    "name": "Ingress Tool Transfer",
-   "sessions": 538,
+   "sessions": 568,
    "meaning": "Pulled a file onto the machine from an outside server",
    "common": false
   },
   {
    "id": "T1053.003",
    "name": "Cron",
-   "sessions": 54,
+   "sessions": 58,
    "meaning": "Scheduled itself with cron to survive reboots",
    "common": false
   }
@@ -1504,20 +1604,20 @@
  "campaigns": [
   {
    "id": "fe06ae3e",
-   "ips": 364,
-   "sessions": 491,
+   "ips": 374,
+   "sessions": 515,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-24",
    "tags": [
     "adds SSH key"
    ]
   },
   {
    "id": "ed7cfce5",
-   "ips": 225,
-   "sessions": 1811,
+   "ips": 226,
+   "sessions": 1812,
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "tags": [
     "escapes restricted shell",
     "fingerprints device"
@@ -1525,10 +1625,10 @@
   },
   {
    "id": "7109427c",
-   "ips": 222,
-   "sessions": 1733,
+   "ips": 223,
+   "sessions": 1734,
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "tags": [
     "hunts for writable folder",
     "makes file executable",
@@ -1537,20 +1637,20 @@
   },
   {
    "id": "d8a49c45",
-   "ips": 164,
-   "sessions": 185,
+   "ips": 172,
+   "sessions": 193,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-21",
    "tags": [
     "adds SSH key"
    ]
   },
   {
    "id": "3e01d27c",
-   "ips": 102,
-   "sessions": 107,
+   "ips": 104,
+   "sessions": 109,
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "tags": [
     "hunts for writable folder",
     "escapes restricted shell",
@@ -1559,20 +1659,20 @@
   },
   {
    "id": "7ab552f0",
-   "ips": 91,
-   "sessions": 115147,
+   "ips": 102,
+   "sessions": 135921,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-25",
    "tags": [
     "recon only"
    ]
   },
   {
    "id": "975f7cb0",
-   "ips": 83,
-   "sessions": 93,
+   "ips": 95,
+   "sessions": 109,
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-24",
    "tags": [
     "hunts for writable folder",
     "kills processes",
@@ -1580,13 +1680,13 @@
    ]
   },
   {
-   "id": "d31a5e1e",
-   "ips": 62,
-   "sessions": 66,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-14",
+   "id": "6fa4c8ac",
+   "ips": 65,
+   "sessions": 68,
+   "first_seen": "2026-11-06",
+   "last_seen": "2026-12-24",
    "tags": [
-    "adds SSH key"
+    "recon only"
    ]
   }
  ],
@@ -1594,65 +1694,65 @@
   {
    "sha256": "a8460f446be540410004b1a8db4083773fa46f7fe76fa84219c93daa1669f8f2",
    "first_seen": "2026-11-25",
-   "sessions": 816,
-   "ips": 607,
+   "sessions": 856,
+   "ips": 630,
    "size": 389,
    "kind": "download"
   },
   {
    "sha256": "5719bf7113fb6d32a1d54a8b2acb325775e1b775acd7d122a4022bd71ce61394",
    "first_seen": "2026-11-29",
-   "sessions": 73,
-   "ips": 73,
+   "sessions": 85,
+   "ips": 83,
    "size": 521,
    "kind": "download"
   },
   {
    "sha256": "f533f666179c215da97d8154ecb73df394eccc2a8edbb21b6f14d31b4fc75d77",
    "first_seen": "2026-11-29",
-   "sessions": 73,
-   "ips": 73,
+   "sessions": 85,
+   "ips": 83,
    "size": 432,
    "kind": "download"
   },
   {
    "sha256": "753c88f2bac97f5c783efd5a9750a178b0c4ae5afd960c40fd350f303d697442",
    "first_seen": "2026-11-29",
-   "sessions": 61,
-   "ips": 61,
+   "sessions": 73,
+   "ips": 71,
    "size": 2016,
+   "kind": "download"
+  },
+  {
+   "sha256": "5ab565ab4e4eae7a899a764ad2f7d696d099573a8a3f2ca344b1068dd3cae19d",
+   "first_seen": "2026-12-03",
+   "sessions": 56,
+   "ips": 54,
+   "size": 115788,
    "kind": "download"
   },
   {
    "sha256": "4ffd7c1b8f50413394af8bf7a11ea09ce60f57d797253ce738803183bcb27ed2",
    "first_seen": "2026-12-03",
-   "sessions": 46,
-   "ips": 46,
+   "sessions": 56,
+   "ips": 54,
    "size": 117868,
    "kind": "download"
   },
   {
    "sha256": "b77903876f2576f16e26ea5c4f3d0fc25df203993022688d9b1e37ac55a99df5",
    "first_seen": "2026-12-03",
-   "sessions": 44,
-   "ips": 44,
+   "sessions": 55,
+   "ips": 53,
    "size": 83368,
    "kind": "download"
   },
   {
    "sha256": "dea6ea54f93fc253cf4eae6c18e9b212a1884bfc905ac48e1b1b8d2db11dfefa",
    "first_seen": "2026-12-03",
-   "sessions": 44,
-   "ips": 44,
+   "sessions": 55,
+   "ips": 53,
    "size": 108016,
-   "kind": "download"
-  },
-  {
-   "sha256": "5ab565ab4e4eae7a899a764ad2f7d696d099573a8a3f2ca344b1068dd3cae19d",
-   "first_seen": "2026-12-03",
-   "sessions": 44,
-   "ips": 44,
-   "size": 115788,
    "kind": "download"
   },
   {
@@ -1690,16 +1790,16 @@
   {
    "sha256": "35b1e72dc1201d2ffaa82f24043f53ef0f52c4f86be9abe6d23fa52f91383468",
    "first_seen": "2026-11-06",
-   "sessions": 23,
-   "ips": 22,
+   "sessions": 24,
+   "ips": 23,
    "size": 80,
    "kind": "download"
   },
   {
    "sha256": "94f2e4d8d4436874785cd14e6e6d403507b8750852f7f2040352069a75da4c00",
    "first_seen": "2026-11-09",
-   "sessions": 17,
-   "ips": 15,
+   "sessions": 18,
+   "ips": 16,
    "size": 30304472,
    "kind": "upload"
   },
@@ -1757,6 +1857,14 @@
    "sessions": 2,
    "ips": 2,
    "size": 524288,
+   "kind": "upload"
+  },
+  {
+   "sha256": "9e5b93d3095f577136717e6aae8b51fea50d66ef9123eedccfc23b8faebf6d6c",
+   "first_seen": "2026-12-15",
+   "sessions": 2,
+   "ips": 2,
+   "size": 32768,
    "kind": "upload"
   },
   {
@@ -1858,7 +1966,7 @@
   {
    "sha256": "405917c053b77cc2007a7bd7bc1231644fcf51df5008b99e87f7ff50540a119a",
    "first_seen": "2026-12-13",
-   "sessions": 6,
+   "sessions": 7,
    "ips": 1,
    "size": 131072,
    "kind": "download"
@@ -1866,7 +1974,7 @@
   {
    "sha256": "46239d12354565470c5bf6b519d3d8b52f1252a4c3defab8a65d73c16a6cc0f4",
    "first_seen": "2026-12-13",
-   "sessions": 6,
+   "sessions": 7,
    "ips": 1,
    "size": 720828,
    "kind": "download"
@@ -2168,6 +2276,14 @@
    "kind": "download"
   },
   {
+   "sha256": "2f547e35e8f98fd76dbdd1d4b0e9b750cadaabcafcc099f671d2147debffcb99",
+   "first_seen": "2026-12-14",
+   "sessions": 2,
+   "ips": 1,
+   "size": 524288,
+   "kind": "upload"
+  },
+  {
    "sha256": "21f75343da0bf1f40b4642d32c5b9fdc7d5e3a13a46640aff85edd4aa4d274c6",
    "first_seen": "2026-12-14",
    "sessions": 2,
@@ -2189,6 +2305,22 @@
    "sessions": 2,
    "ips": 1,
    "size": 8368256,
+   "kind": "download"
+  },
+  {
+   "sha256": "f05969a0d4bdc660fcc00601cbfd0f00a7e0b0aefb34c09b4865ac738c2228d8",
+   "first_seen": "2026-12-20",
+   "sessions": 2,
+   "ips": 1,
+   "size": 1063,
+   "kind": "download"
+  },
+  {
+   "sha256": "7f9a606486e0d24756a2c927b5a89741616c20779afa3d48739775dba1f5005a",
+   "first_seen": "2026-12-20",
+   "sessions": 2,
+   "ips": 1,
+   "size": 165912,
    "kind": "download"
   },
   {
@@ -2512,14 +2644,6 @@
    "kind": "download"
   },
   {
-   "sha256": "2f547e35e8f98fd76dbdd1d4b0e9b750cadaabcafcc099f671d2147debffcb99",
-   "first_seen": "2026-12-14",
-   "sessions": 1,
-   "ips": 1,
-   "size": 524288,
-   "kind": "upload"
-  },
-  {
    "sha256": "b6abe7085fc26a157f98d78061026d2c7c9f7a887613b85e55788fbb5cfa6922",
    "first_seen": "2026-12-14",
    "sessions": 1,
@@ -2584,54 +2708,126 @@
    "kind": "upload"
   },
   {
-   "sha256": "9e5b93d3095f577136717e6aae8b51fea50d66ef9123eedccfc23b8faebf6d6c",
-   "first_seen": "2026-12-15",
+   "sha256": "00deea7003eef2f30f2c84d1497a42c1f375d802ddd17bde455d5fde2a63631f",
+   "first_seen": "2026-12-18",
    "sessions": 1,
    "ips": 1,
-   "size": 32768,
+   "size": 589824,
    "kind": "upload"
+  },
+  {
+   "sha256": "169e1952898276010f212f609c4956a4fd89daa35ce3fa45c31357b44149efaf",
+   "first_seen": "2026-12-19",
+   "sessions": 1,
+   "ips": 1,
+   "size": 1474560,
+   "kind": "upload"
+  },
+  {
+   "sha256": "f3050c606e01be56a1408592c4d0575d15792536196e0120e78d3ea1b244d091",
+   "first_seen": "2026-12-20",
+   "sessions": 1,
+   "ips": 1,
+   "size": 206452,
+   "kind": "download"
+  },
+  {
+   "sha256": "27d205dc183ea2fad0e55e10b206404be20908e39a74569ff99182d7326ed9c0",
+   "first_seen": "2026-12-22",
+   "sessions": 1,
+   "ips": 1,
+   "size": 262144,
+   "kind": "upload"
+  },
+  {
+   "sha256": "587658c8e30b55816ed259001446b807b472034ae2a67c1c40011c3cc0d3345e",
+   "first_seen": "2026-12-23",
+   "sessions": 1,
+   "ips": 1,
+   "size": 706120,
+   "kind": "download"
+  },
+  {
+   "sha256": "b9e643a8e78d2ce745fbe73eb505c8a0cc49842803077809b2267817979d10b0",
+   "first_seen": "2026-12-23",
+   "sessions": 1,
+   "ips": 1,
+   "size": 30171136,
+   "kind": "upload"
+  },
+  {
+   "sha256": "a0c36e22ee4f880e0ed9abad974a8a44bd36d3ef981aae70495c0a4e5da5d565",
+   "first_seen": "2026-12-23",
+   "sessions": 1,
+   "ips": 1,
+   "size": 6619136,
+   "kind": "upload"
+  },
+  {
+   "sha256": "8176705fb9388f2334a941f202eec84eff3bef9f41e5c82e2302580fb35af7bb",
+   "first_seen": "2026-12-23",
+   "sessions": 1,
+   "ips": 1,
+   "size": 1821,
+   "kind": "download"
+  },
+  {
+   "sha256": "8918f7fd16206dce7e2d049725949655c102efe37934046e43c8e55d12d227d3",
+   "first_seen": "2026-12-23",
+   "sessions": 1,
+   "ips": 1,
+   "size": 267224,
+   "kind": "download"
+  },
+  {
+   "sha256": "f0c81b9df1c974cc8e6d7389515405218f6891b2ebd0f4c631077a98985f69d9",
+   "first_seen": "2026-12-24",
+   "sessions": 1,
+   "ips": 1,
+   "size": 1009864,
+   "kind": "download"
   }
  ],
  "credentials": [
   [
    "admin / firetide",
-   11192
+   15985
   ],
   [
    "root / 5up",
-   9400
-  ],
-  [
-   "root / arris",
-   9047
-  ],
-  [
-   "default / tluafed",
-   8550
+   14559
   ],
   [
    "onuser / onuser123",
-   8351
+   12931
+  ],
+  [
+   "root / arris",
+   12103
   ],
   [
    "1111 / 1111",
-   6903
+   11583
   ],
   [
-   "nobody / nobody",
-   6392
-  ],
-  [
-   "Alphanetworks / Wj5eH%JC",
-   5978
-  ],
-  [
-   "admin / 0",
-   5963
+   "default / tluafed",
+   10521
   ],
   [
    "root / founder88\\x00\\x00",
-   5733
+   9512
+  ],
+  [
+   "root / juantech",
+   8892
+  ],
+  [
+   "nobody / nobody",
+   8845
+  ],
+  [
+   "Alphanetworks / Wj5eH%JC",
+   8428
   ]
  ]
 }
